@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.2.2" orientation="orthogonal" renderorder="right-down" width="7" height="8" tilewidth="64" tileheight="64" infinite="0" nextlayerid="9" nextobjectid="773">
+ <properties>
+  <property name="color" type="color" value="#96000000"/>
+ </properties>
+ <objectgroup id="1" name="table">
+  <object id="768" name="tab" x="-400" y="-192" width="272" height="544"/>
+ </objectgroup>
+ <objectgroup id="2" name="buttonImage">
+  <object id="753" x="0" y="0" width="448" height="512">
+   <properties>
+    <property name="color" type="color" value="#ff898989"/>
+    <property name="name" value="scroll_h"/>
+   </properties>
+  </object>
+  <object id="765" name="color_cover" x="0" y="544" width="80" height="80" visible="0">
+   <properties>
+    <property name="name" value="point"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="8" name="button">
+  <object id="772" name="close" x="416" y="-32" width="32" height="32">
+   <properties>
+    <property name="style" value="close"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="4" name="label">
+  <object id="766" name="color_name" x="0" y="624" width="80" height="16" visible="0">
+   <properties>
+    <property name="color" type="color" value="#ffffffff"/>
+    <property name="scale" type="float" value="0.45"/>
+    <property name="style" value="txt"/>
+    <property name="text" value="name"/>
+   </properties>
+  </object>
+  <object id="769" x="2" y="4" width="80" height="28">
+   <properties>
+    <property name="isLeft" type="bool" value="true"/>
+    <property name="style" value="txt"/>
+    <property name="text" value="From :"/>
+   </properties>
+  </object>
+  <object id="770" name="styleName" x="82" y="4" width="96" height="28">
+   <properties>
+    <property name="isLeft" type="bool" value="true"/>
+    <property name="style" value="txt"/>
+    <property name="text" value="Label"/>
+   </properties>
+  </object>
+  <object id="771" x="128" y="-32" width="192" height="32">
+   <properties>
+    <property name="style" value="title"/>
+    <property name="text" value="Style"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="6" name="scrollPane">
+  <object id="759" name="scroll" x="28" y="38" width="392" height="448">
+   <properties>
+    <property name="actor" value="tab"/>
+    <property name="scrollX" type="bool" value="false"/>
+    <property name="scrollY" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="7" name="list">
+  <object id="767" name="actorsList" x="28" y="38" width="392" height="448">
+   <properties>
+    <property name="style" value=""/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.2.2" orientation="orthogonal" renderorder="right-down" width="13" height="7" tilewidth="64" tileheight="64" infinite="0" nextlayerid="11" nextobjectid="941">
+ <properties>
+  <property name="color" type="color" value="#ff373737"/>
+ </properties>
+ <objectgroup id="7" name="group" locked="1">
+  <object id="912" name="g_style_scrollPane" x="0" y="0" width="384" height="448">
+   <properties>
+    <property name="isTransform" type="bool" value="false"/>
+    <property name="outStage" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="913" name="g_view_scrollPane" x="512" y="0" width="320" height="448">
+   <properties>
+    <property name="isTransform" type="bool" value="false"/>
+    <property name="outStage" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="940" name="group_test" x="880" y="-64" width="432" height="576">
+   <properties>
+    <property name="outStage" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="2" name="buttonImage"/>
+ <objectgroup id="3" name="label"/>
+ <objectgroup id="10" name="propValue">
+  <object id="920" name="background" x="16" y="16" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_scrollPane"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="923" name="hScrollKnob" x="16" y="112" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_scrollPane"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="924" name="vScroll" x="16" y="144" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_scrollPane"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="926" name="vScrollKnob" x="16" y="176" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_scrollPane"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="936" name="hScroll" x="16" y="80" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_scrollPane"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="938" name="corner" x="16" y="48" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_scrollPane"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="9" name="scrollPane">
+  <object id="921" name="scrollPane_test" x="560" y="64" width="240" height="320">
+   <properties>
+    <property name="actor" value="group_test"/>
+    <property name="color" type="color" value="#ffebebeb"/>
+    <property name="group" value="g_view_scrollPane"/>
+    <property name="scrollX" type="bool" value="true"/>
+    <property name="scrollY" type="bool" value="true"/>
+    <property name="style" value="test"/>
+    <property name="text" value="Test scrollPane"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.2.2" orientation="orthogonal" renderorder="right-down" width="13" height="7" tilewidth="64" tileheight="64" infinite="0" nextlayerid="11" nextobjectid="940">
+ <properties>
+  <property name="color" type="color" value="#ff373737"/>
+ </properties>
+ <objectgroup id="7" name="group" locked="1">
+  <object id="912" name="g_style_slider" x="0" y="0" width="384" height="448">
+   <properties>
+    <property name="isTransform" type="bool" value="false"/>
+    <property name="outStage" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="913" name="g_view_slider" x="512" y="0" width="320" height="448">
+   <properties>
+    <property name="isTransform" type="bool" value="false"/>
+    <property name="outStage" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="2" name="buttonImage"/>
+ <objectgroup id="3" name="label"/>
+ <objectgroup id="10" name="propValue">
+  <object id="920" name="background" x="16" y="32" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_slider"/>
+    <property name="must" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="923" name="disabledBackground" x="16" y="144" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_slider"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="924" name="knob" x="16" y="176" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_slider"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="926" name="disabledKnob" x="16" y="208" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_slider"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="928" name="knobBefore" x="16" y="240" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_slider"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="930" name="knobAfter" x="16" y="272" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_slider"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="932" name="disabledKnobBefore" x="16" y="304" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_slider"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="935" name="disabledKnobAfter" x="16" y="336" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_slider"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="936" name="knobDown" x="16" y="112" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_slider"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="938" name="knobOver" x="16" y="80" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_slider"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="9" name="slider">
+  <object id="921" name="slider_test" x="544" y="176" width="272" height="64">
+   <properties>
+    <property name="color" type="color" value="#ffebebeb"/>
+    <property name="group" value="g_view_slider"/>
+    <property name="style" value="test"/>
+    <property name="text" value="Test slider"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.2.2" orientation="orthogonal" renderorder="left-down" width="16" height="10" tilewidth="64" tileheight="64" infinite="0" nextlayerid="12" nextobjectid="775">
+ <properties>
+  <property name="background" value=""/>
+  <property name="color" type="color" value="#ff373737"/>
+ </properties>
+ <layer id="11" name="Calque 1" width="16" height="10">
+  <data encoding="base64" compression="zlib">
+   eJxjYBgFo2DgAAACgAAB
+  </data>
+ </layer>
+ <objectgroup id="6" name="table"/>
+ <objectgroup id="2" name="buttonImage">
+  <object id="717" name="home" x="16" y="16" width="64" height="64">
+   <properties>
+    <property name="name" value="home"/>
+    <property name="screen" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="textButton">
+  <object id="748" name="locked" x="0" y="704" width="96" height="96" visible="0">
+   <properties>
+    <property name="scale" type="float" value="1.2"/>
+    <property name="style" value="locked"/>
+   </properties>
+  </object>
+  <object id="749" name="unlocked" x="0" y="704" width="96" height="96" visible="0">
+   <properties>
+    <property name="scale" type="float" value="1.2"/>
+    <property name="style" value="unlocked"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="7" name="page">
+  <object id="747" name="page" x="128" y="112" width="768" height="448">
+   <properties>
+    <property name="back" type="color" value="#ffffaa7f"/>
+    <property name="isTransform" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="4" name="label">
+  <object id="740" x="320" y="16" width="384" height="64">
+   <properties>
+    <property name="centerx" type="bool" value="true"/>
+    <property name="color" type="color" value="#ffbf7f00"/>
+    <property name="scale" type="float" value="1.6"/>
+    <property name="screen" type="bool" value="true"/>
+    <property name="style" value="txt"/>
+    <property name="text" value="Select Level"/>
+   </properties>
+  </object>
+  <object id="757" x="0" y="0">
+   <properties>
+    <property name="isLeft" type="bool" value="true"/>
+   </properties>
+   <polyline points="0,0 1024,640"/>
+  </object>
+  <object id="758" x="1024" y="0">
+   <properties>
+    <property name="scale" type="float" value="0.7"/>
+   </properties>
+   <polyline points="0,0 -1024,640"/>
+  </object>
+ </objectgroup>
+</map>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.2.2" orientation="orthogonal" renderorder="right-down" width="2" height="7" tilewidth="64" tileheight="64" infinite="0" nextlayerid="8" nextobjectid="770">
+ <properties>
+  <property name="color" type="color" value="#aa000000"/>
+ </properties>
+ <objectgroup id="7" name="table">
+  <object id="768" name="tabStyle_list" x="0" y="0" width="112" height="440">
+   <properties>
+    <property name="screen" type="bool" value="false"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="textButton">
+  <object id="758" name="newStyle" x="0" y="480" width="112" height="32">
+   <properties>
+    <property name="screen" type="bool" value="false"/>
+    <property name="style" value="unselected_style"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="6" name="scrollPane">
+  <object id="769" name="scrollList" x="0" y="0" width="112" height="440">
+   <properties>
+    <property name="actor" value="tabStyle_list"/>
+    <property name="screen" type="bool" value="false"/>
+    <property name="scrollX" type="bool" value="true"/>
+    <property name="scrollY" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

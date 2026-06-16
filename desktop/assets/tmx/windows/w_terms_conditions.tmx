@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.2.2" orientation="orthogonal" renderorder="right-down" width="15" height="9" tilewidth="64" tileheight="64" infinite="0" nextlayerid="6" nextobjectid="776">
+ <properties>
+  <property name="color" type="color" value="#aa000000"/>
+ </properties>
+ <objectgroup id="2" name="button">
+  <object id="775" name="txtback" x="32" y="32" width="896" height="528">
+   <properties>
+    <property name="color" type="color" value="#ffc0c0c0"/>
+    <property name="name" value="scroll_h"/>
+   </properties>
+  </object>
+  <object id="757" name="close" x="928" y="-16" width="48" height="48">
+   <properties>
+    <property name="name" value="close"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="5" name="image">
+  <object id="761" x="0" y="0" width="960" height="576">
+   <properties>
+    <property name="color" type="color" value="#ff898989"/>
+    <property name="name" value="back_label"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="label">
+  <object id="768" x="288" y="-16" width="384" height="48">
+   <properties>
+    <property name="color" type="color" value="#ffbf7f00"/>
+    <property name="scale" type="float" value="1.4"/>
+    <property name="style" value=""/>
+    <property name="text" value="Terms &amp; Conditions"/>
+   </properties>
+  </object>
+  <object id="773" name="text" x="64" y="32" width="832" height="528">
+   <properties>
+    <property name="scale" type="float" value="1"/>
+    <property name="style" value="txt"/>
+    <property name="text">.
+..
+
+Terms &amp; Conditions
+
+By downloading , playing or using the game or the app,  these terms will automatically apply to you – you should make sure therefore that you read them carefully before using our games / apps.  You’re not allowed to copy, or modify the game / app or  any part of it,  or our trademarks in any way. You’re not allowed to attempt to extract the source code of the game / app,  and you also shouldn’t try to translate the game / app into other languages, or make derivative versions. The game / app  itself, and all the trade marks, copyright, database rights and other intellectual property rights related to it, still belong to Diora.
+
+Diora is committed to ensuring that  the game / app is as useful and efficient as possible. For that reason, we reserve the right to make changes to the game / app or to charge for its services, at any time and for any reason. We will never charge you for the game / app or its services without making it very clear to you exactly what you’re paying for.
+
+Our Games / Apps may stores and processes personal data that you have provided to us, in order to provide our Service. It’s your responsibility to keep your phone and access to the app secure. We therefore recommend that you do not jailbreak or root your phone, which is the process of removing software restrictions and limitations imposed by the official operating system of your device. It could make your device vulnerable to malware/viruses/malicious programs, compromise your phone’s security features and it could mean that our games / apps won’t work properly or at all.
+
+You should be aware that there are certain things that Diora will not take responsibility for. Certain functions of the game / app will require the game / app to have an active internet connection. The connection can be Wi-Fi, or provided by your mobile network provider, but Diora cannot take responsibility for the game / app not working at full functionality if you don’t have access to Wi-Fi, and you don’t have any of your data allowance left.
+
+If you’re using the game / app outside of an area with Wi-Fi, you should remember that your terms of the agreement with your mobile network provider will still apply. As a result, you may be charged by your mobile provider for the cost of data for the duration of the connection while accessing the game / app, or other third party charges. In using the game / app, you’re accepting responsibility for any such charges, including roaming data charges if you use the game / app outside of your home territory (i.e. region or country) without turning off data roaming. If you are not the bill payer for the device on which you’re using the game / app, please be aware that we assume that you have received permission from the bill payer for using the game / app.
+
+Along the same lines, Diora cannot always take responsibility for the way you use the game / app i.e. You need to make sure that your device stays charged – if it runs out of battery and you can’t turn it on to avail the Service, Diora cannot accept responsibility.
+
+With respect to Diora’s responsibility for your use of the game / app, when you’re using the game / app, it’s important to bear in mind that although we endeavour to ensure that it is updated and correct at all times, we do rely on third parties to provide information to us so that we can make it available to you. Diora accepts no liability for any loss, direct or indirect, you experience as a result of relying wholly on this functionality of the game / app.
+
+At some point, we may wish to update the game / app. The game / app is currently available on Android – the requirements for system(and for any additional systems we decide to extend the availability of the game / app to) may change, and you’ll need to download the updates if you want to keep using the game / app. Diora does not promise that it will always update the game / app so that it is relevant to you and/or works with the Android version that you have installed on your device. However, you promise to always accept updates to the application when offered to you, We may also wish to stop providing the game / app, and may terminate use of it at any time without giving notice of termination to you. Unless we tell you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must stop using the game / app, and (if needed) delete it from your device.
+
+Important for Playing Games
+
+Our games its made just for fun and to give you better experience of playing games , we are not responsible for any bad habit for using our game , Play just for fun , do not play for gambling we accepts no liability for any loss .
+
+Changes to This Terms and Conditions
+
+we may update our Terms and Conditions from time to time. Thus, you are advised to review this page periodically for any changes. we will notify you of any changes by posting the new Terms and Conditions on this page. These changes are effective immediately after they are posted on this page.
+
+Contact Us
+
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us.
+Diora Company :
+email : diora_contact@gmail.com;
+instagram : diora.games
+
+</property>
+    <property name="warp" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="4" name="scrollPane">
+  <object id="774" name="scroll" x="32" y="32" width="896" height="528">
+   <properties>
+    <property name="actor" value="text"/>
+    <property name="scrollX" type="bool" value="true"/>
+    <property name="scrollY" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

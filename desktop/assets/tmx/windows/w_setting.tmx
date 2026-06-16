@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.2.2" orientation="orthogonal" renderorder="right-down" width="8" height="5" tilewidth="64" tileheight="64" infinite="0" nextlayerid="5" nextobjectid="754">
+ <properties>
+  <property name="color" type="color" value="#00363636"/>
+ </properties>
+ <objectgroup id="2" name="buttonImage">
+  <object id="742" x="0" y="0" width="512" height="320">
+   <properties>
+    <property name="name" value="win0"/>
+   </properties>
+  </object>
+  <object id="752" name="close" x="464" y="-16" width="64" height="64">
+   <properties>
+    <property name="name" value="close"/>
+    <property name="screen" type="bool" value="false"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="label">
+  <object id="750" x="128" y="16" width="256" height="64">
+   <properties>
+    <property name="scale" type="float" value="1.5"/>
+    <property name="style" value=""/>
+    <property name="text" value="Settings"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="4" name="checkBox">
+  <object id="743" name="music" x="80" y="144" width="96" height="96">
+   <properties>
+    <property name="name" value="music"/>
+   </properties>
+  </object>
+  <object id="744" name="sound" x="336" y="144" width="96" height="96">
+   <properties>
+    <property name="name" value="sound"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.2.2" orientation="orthogonal" renderorder="right-down" width="16" height="10" tilewidth="64" tileheight="64" infinite="0" nextlayerid="5" nextobjectid="380">
+ <objectgroup id="1" name="table" locked="1"/>
+ <objectgroup id="2" name="buttonImage">
+  <object id="343" name="pause" x="960" y="16" width="48" height="48">
+   <properties>
+    <property name="name" value="pause"/>
+    <property name="screen" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="370" name="setting" x="960" y="80" width="48" height="48">
+   <properties>
+    <property name="name" value="setting"/>
+    <property name="screen" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="375" name="up" x="912" y="528" width="96" height="96">
+   <properties>
+    <property name="pix" type="color" value="#9b2b6c35"/>
+    <property name="screen" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="376" name="left" x="16" y="528" width="96" height="96">
+   <properties>
+    <property name="pix" type="color" value="#9b6c1b5d"/>
+    <property name="screen" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="377" name="right" x="144" y="528" width="96" height="96">
+   <properties>
+    <property name="pix" type="color" value="#9b29466c"/>
+    <property name="screen" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="progress"/>
+ <objectgroup id="4" name="label">
+  <object id="363" name="fps" x="8" y="2" width="48" height="60" visible="0">
+   <properties>
+    <property name="scale" type="float" value="0.85"/>
+    <property name="style" value="text"/>
+    <property name="text" value="00"/>
+   </properties>
+  </object>
+  <object id="371" name="level" x="960" y="144" width="48" height="24">
+   <properties>
+    <property name="isLeft" type="bool" value="false"/>
+    <property name="scale" type="float" value="0.8"/>
+    <property name="screen" type="bool" value="true"/>
+    <property name="style" value="nbr"/>
+    <property name="text" value="01"/>
+   </properties>
+  </object>
+  <object id="373" name="level" x="960" y="168" width="48" height="24">
+   <properties>
+    <property name="isLeft" type="bool" value="false"/>
+    <property name="scale" type="float" value="0.8"/>
+    <property name="screen" type="bool" value="true"/>
+    <property name="style" value="nbr"/>
+    <property name="text" value="000"/>
+   </properties>
+  </object>
+  <object id="374" name="fps" x="9" y="9" width="32" height="27">
+   <properties>
+    <property name="isLeft" type="bool" value="true"/>
+    <property name="scale" type="float" value="0.6"/>
+    <property name="screen" type="bool" value="true"/>
+    <property name="style" value="nbr"/>
+    <property name="text" value="00"/>
+   </properties>
+  </object>
+  <object id="378" name="nbr" x="960" y="192" width="48" height="24">
+   <properties>
+    <property name="isLeft" type="bool" value="false"/>
+    <property name="scale" type="float" value="0.8"/>
+    <property name="screen" type="bool" value="true"/>
+    <property name="style" value="nbr"/>
+    <property name="text" value="000"/>
+   </properties>
+  </object>
+  <object id="379" name="call" x="960" y="216" width="48" height="24">
+   <properties>
+    <property name="isLeft" type="bool" value="false"/>
+    <property name="scale" type="float" value="0.8"/>
+    <property name="screen" type="bool" value="true"/>
+    <property name="style" value="nbr"/>
+    <property name="text" value="000"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

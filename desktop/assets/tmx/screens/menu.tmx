@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.3.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="10" height="6" tilewidth="64" tileheight="64" infinite="0" nextlayerid="13" nextobjectid="656">
+ <properties>
+  <property name="color" type="color" value="#ff373737"/>
+ </properties>
+ <objectgroup id="9" name="group"/>
+ <objectgroup id="2" name="table"/>
+ <objectgroup id="3" name="buttonImage">
+  <object id="470" name="tmp" x="-96" y="-96" width="96" height="96" visible="0">
+   <properties>
+    <property name="name" value="play"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="11" name="button">
+  <object id="638" name="del" x="515" y="192" width="32" height="32">
+   <properties>
+    <property name="style" value="remove"/>
+   </properties>
+  </object>
+  <object id="639" name="add" x="477" y="192" width="32" height="32">
+   <properties>
+    <property name="style" value="add"/>
+   </properties>
+  </object>
+  <object id="614" name="ok" x="480" y="128" width="60.5217" height="60.5217">
+   <properties>
+    <property name="style" value="edit"/>
+   </properties>
+  </object>
+  <object id="597" name="close" x="592" y="16" width="32" height="32">
+   <properties>
+    <property name="screen" type="bool" value="true"/>
+    <property name="style" value="close"/>
+   </properties>
+  </object>
+  <object id="596" name="apropos" x="16" y="16" width="32" height="32">
+   <properties>
+    <property name="screen" type="bool" value="true"/>
+    <property name="style" value="apropos"/>
+   </properties>
+  </object>
+  <object id="653" name="setting" x="64" y="16" width="32" height="32">
+   <properties>
+    <property name="screen" type="bool" value="true"/>
+    <property name="style" value="setting"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="6" name="page"/>
+ <objectgroup id="4" name="label"/>
+ <objectgroup id="5" name="textButton"/>
+ <objectgroup id="12" name="image">
+  <object id="649" x="0" y="40" width="640" height="2">
+   <properties>
+    <property name="pix" type="color" value="#ff898989"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="8" name="textField">
+  <object id="655" name="ppm" x="256" y="224" width="64" height="60.5217">
+   <properties>
+    <property name="text" value="70"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="10" name="selectBox">
+  <object id="628" name="selectBox_test" x="96" y="128" width="384" height="60.5217"/>
+ </objectgroup>
+ <objectgroup id="7" name="textTooltip">
+  <object id="600" x="240" y="608" width="96" height="32.0588" visible="0">
+   <properties>
+    <property name="actor" value="ok"/>
+    <property name="style" value=""/>
+    <property name="text" value="Edit Skin"/>
+   </properties>
+  </object>
+  <object id="610" x="128" y="544" width="96" height="32.0588" visible="0">
+   <properties>
+    <property name="actor" value="drawable"/>
+    <property name="style" value=""/>
+    <property name="text" value="Drawable"/>
+   </properties>
+  </object>
+  <object id="611" x="0" y="608" width="96" height="32.0588" visible="0">
+   <properties>
+    <property name="actor" value="apropos"/>
+    <property name="style" value=""/>
+    <property name="text" value="about"/>
+   </properties>
+  </object>
+  <object id="617" x="128" y="576" width="96" height="32.0588" visible="0">
+   <properties>
+    <property name="actor" value="font"/>
+    <property name="style" value=""/>
+    <property name="text" value="Font"/>
+   </properties>
+  </object>
+  <object id="618" x="128" y="608" width="96" height="32.0588" visible="0">
+   <properties>
+    <property name="actor" value="color"/>
+    <property name="style" value=""/>
+    <property name="text" value="Color"/>
+   </properties>
+  </object>
+  <object id="640" x="240" y="576" width="96" height="32.0588" visible="0">
+   <properties>
+    <property name="actor" value="add"/>
+    <property name="style" value=""/>
+    <property name="text" value="Add new project"/>
+   </properties>
+  </object>
+  <object id="641" x="240" y="544" width="96" height="32.0588" visible="0">
+   <properties>
+    <property name="actor" value="del"/>
+    <property name="style" value=""/>
+    <property name="text" value="remove project"/>
+   </properties>
+  </object>
+  <object id="644" x="336" y="608" width="96" height="32.0588" visible="0">
+   <properties>
+    <property name="actor" value="copy_png"/>
+    <property name="style" value=""/>
+    <property name="text" value="copy png font"/>
+   </properties>
+  </object>
+  <object id="645" x="336" y="576" width="96" height="32.0588" visible="0">
+   <properties>
+    <property name="actor" value="copy_font"/>
+    <property name="style" value=""/>
+    <property name="text" value="copy fonts"/>
+   </properties>
+  </object>
+  <object id="646" x="336" y="544" width="96" height="32.0588" visible="0">
+   <properties>
+    <property name="actor" value="pack_sprite"/>
+    <property name="style" value=""/>
+    <property name="text" value="pack sprites"/>
+   </properties>
+  </object>
+  <object id="647" x="336" y="512" width="96" height="32.0588" visible="0">
+   <properties>
+    <property name="actor" value="pack_ui"/>
+    <property name="style" value=""/>
+    <property name="text" value="pack ui"/>
+   </properties>
+  </object>
+  <object id="648" x="0" y="576" width="96" height="32.0588" visible="0">
+   <properties>
+    <property name="actor" value="close"/>
+    <property name="style" value=""/>
+    <property name="text" value="close"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

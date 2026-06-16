@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.2.2" orientation="orthogonal" renderorder="right-down" width="13" height="7" tilewidth="64" tileheight="64" infinite="0" nextlayerid="12" nextobjectid="956">
+ <properties>
+  <property name="color" type="color" value="#ff373737"/>
+ </properties>
+ <objectgroup id="7" name="group">
+  <object id="922" name="g_style_button" x="0" y="0" width="384" height="528">
+   <properties>
+    <property name="isTransform" type="bool" value="false"/>
+    <property name="outStage" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="923" name="g_view_button" x="512" y="0" width="320" height="448">
+   <properties>
+    <property name="isTransform" type="bool" value="false"/>
+    <property name="outStage" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="2" name="buttonImage"/>
+ <objectgroup id="3" name="label"/>
+ <objectgroup id="11" name="propValue">
+  <object id="926" name="up" x="16" y="32" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="928" name="down" x="16" y="64" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="930" name="over" x="16" y="96" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="932" name="focused" x="16" y="128" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="934" name="disabled" x="16" y="256" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="936" name="checked" x="16" y="160" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="938" name="checkedOver" x="16" y="192" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="940" name="checkedFocused" x="16" y="224" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="must" type="bool" value="false"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="10" name="value">
+  <object id="948" name="pressedOffsetX" x="16" y="304" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="max" type="float" value="10"/>
+    <property name="min" type="float" value="-10"/>
+    <property name="step" type="float" value="1"/>
+   </properties>
+  </object>
+  <object id="949" name="pressedOffsetY" x="16" y="336" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="max" type="float" value="10"/>
+    <property name="min" type="float" value="-10"/>
+    <property name="step" type="float" value="1"/>
+   </properties>
+  </object>
+  <object id="950" name="unpressedOffsetX" x="16" y="368" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="max" type="float" value="10"/>
+    <property name="min" type="float" value="-10"/>
+    <property name="step" type="float" value="1"/>
+   </properties>
+  </object>
+  <object id="951" name="unpressedOffsetY" x="16" y="400" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="max" type="float" value="10"/>
+    <property name="min" type="float" value="-10"/>
+    <property name="step" type="float" value="1"/>
+   </properties>
+  </object>
+  <object id="952" name="checkedOffsetX" x="16" y="432" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="max" type="float" value="10"/>
+    <property name="min" type="float" value="-10"/>
+    <property name="step" type="float" value="1"/>
+   </properties>
+  </object>
+  <object id="953" name="checkedOffsetY" x="16" y="464" width="320" height="32">
+   <properties>
+    <property name="group" value="g_style_button"/>
+    <property name="max" type="float" value="10"/>
+    <property name="min" type="float" value="-10"/>
+    <property name="step" type="float" value="1"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="9" name="button">
+  <object id="925" name="button_test" x="608" y="160" width="128" height="128">
+   <properties>
+    <property name="group" value="g_view_button"/>
+    <property name="style" value="test"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

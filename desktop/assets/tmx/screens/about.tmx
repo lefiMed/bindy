@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.2.2" orientation="orthogonal" renderorder="right-down" width="16" height="10" tilewidth="64" tileheight="64" infinite="0" nextlayerid="8" nextobjectid="785">
+ <properties>
+  <property name="background" value=""/>
+  <property name="color" type="color" value="#ff373737"/>
+ </properties>
+ <objectgroup id="1" name="table"/>
+ <objectgroup id="2" name="scrollPane"/>
+ <objectgroup id="3" name="button">
+  <object id="719" name="home" x="960" y="16" width="48" height="48">
+   <properties>
+    <property name="screen" type="bool" value="true"/>
+    <property name="style" value="home"/>
+   </properties>
+  </object>
+  <object id="766" name="fb" x="416" y="352" width="64" height="64">
+   <properties>
+    <property name="style" value="fb"/>
+   </properties>
+  </object>
+  <object id="767" name="insta" x="544" y="352" width="64" height="64">
+   <properties>
+    <property name="style" value="insta"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="6" name="image">
+  <object id="780" name="logo" x="400" y="80" width="224" height="224">
+   <properties>
+    <property name="name" value="diora"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="4" name="label">
+  <object id="747" name="address" x="576" y="1072" width="176" height="48" visible="0">
+   <properties>
+    <property name="isLeft" type="bool" value="true"/>
+    <property name="name" value="name"/>
+    <property name="scale" type="float" value="0.8"/>
+    <property name="style" value="name"/>
+    <property name="text" value="User"/>
+   </properties>
+  </object>
+  <object id="769" x="256" y="16" width="512" height="64">
+   <properties>
+    <property name="centerx" type="bool" value="true"/>
+    <property name="screen" type="bool" value="true"/>
+    <property name="style" value="title"/>
+    <property name="text" value="Devoleped and Designed by :"/>
+   </properties>
+  </object>
+  <object id="770" x="400" y="304" width="224" height="42.6667">
+   <properties>
+    <property name="style" value="txt"/>
+    <property name="text" value="Do It Once .. Run Anywhere"/>
+   </properties>
+  </object>
+  <object id="771" x="0" y="0">
+   <polyline points="0,0 1024,640"/>
+  </object>
+  <object id="772" x="1024" y="0">
+   <polyline points="0,0 -1024,640"/>
+  </object>
+ </objectgroup>
+ <objectgroup id="7" name="point">
+  <object id="784" name="effect_pos" x="512" y="192">
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="5" name="textButton">
+  <object id="739" name="btnName" x="336" y="960" width="640" height="96" visible="0">
+   <properties>
+    <property name="name" value="msg"/>
+   </properties>
+  </object>
+  <object id="754" name="privacy" x="336" y="544" width="352" height="64">
+   <properties>
+    <property name="text" value="Privacy Policy"/>
+   </properties>
+  </object>
+  <object id="755" name="condition" x="336" y="448" width="352" height="64">
+   <properties>
+    <property name="text" value="Terms Conditions"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

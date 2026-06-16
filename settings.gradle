@@ -1,0 +1,3 @@
+include 'desktop' , 'core'
+include ':diora'
+project (':diora').projectDir = new File('M:/Diora/module/diora')

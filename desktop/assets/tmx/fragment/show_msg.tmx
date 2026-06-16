@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.2.2" orientation="orthogonal" renderorder="right-down" width="10" height="1" tilewidth="32" tileheight="32" infinite="0" nextlayerid="7" nextobjectid="753">
+ <properties>
+  <property name="color" type="color" value="#aa000000"/>
+ </properties>
+ <objectgroup id="6" name="label">
+  <object id="752" name="msg" x="0" y="0" width="320" height="32">
+   <properties>
+    <property name="screen" type="bool" value="true"/>
+    <property name="style" value="tip"/>
+    <property name="text" value="msg . . ."/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>
